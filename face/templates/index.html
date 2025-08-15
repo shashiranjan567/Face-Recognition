@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Age & Gender Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Age & Gender Detection</h1>
+
+    <h2>Upload an Image</h2>
+    <form action="/" method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required>
+        <button type="submit" class="btn">Upload & Predict</button>
+    </form>
+
+    <h2>Live Camera Prediction</h2>
+    <a href="/video_feed" target="_blank" class="btn">Open Webcam</a>
+</div>
+</body>
+</html>
